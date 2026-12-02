@@ -4,6 +4,7 @@
 >   - where and or 
 >   - CRUD: select xx from table; delete from table where xx; insert into table() values(); update table set
 >   - group by --分组，随后select只能查询分组字段和使用聚合函数
+>   - order by --排序 //desc降序，默认升序asc
 >   - limit a,b --查询从a索引，b长度的分页数据
 >   - 模糊查询：_模糊匹配1个字符，%模糊匹配任意个字符
 
